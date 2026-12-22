@@ -39,17 +39,14 @@
   <div class="updated">Last updated: December 2026</div>
 
   <div class="box">
-    <strong>Summary:</strong> StudyMate AI is an <strong>Advanced Learning Platform</strong> that serves Jordanian Tawjihi students, school students, and university students. It combines a structured curriculum library (Tawjihi textbooks, workbooks, past exams) with an AI-powered Q&A assistant that can help with questions across many subjects. It offers 15 free uses and premium subscriptions (monthly/yearly via Google Play). We store only the minimum data needed to provide the service: your account information, your saved lessons, and your usage count. We do not sell your data, do not use it for AI training, and do not share it with third parties beyond the infrastructure providers needed to run the app (Firebase, Google Gemini, OpenAI). You can delete your account at any time.
+    <strong>Summary:</strong> StudyMate AI is a <strong>Tawjihi learning platform</strong> for Jordanian Tawjihi students. It combines a structured curriculum library (Tawjihi textbooks, workbooks, past exams) with an AI-powered Q&A assistant that can help with questions about Tawjihi subjects. It offers 15 free uses and premium subscriptions (monthly/yearly via Google Play). We store only the minimum data needed to provide the service: your account information and your usage count. We do not sell your data, do not use it for AI training, and do not share it with third parties beyond the infrastructure providers needed to run the app (Firebase, OpenAI). You can delete your account at any time.
   </div>
 
   <h2>1. Introduction</h2>
-  <p>This Privacy Policy explains how <strong>StudyMate AI</strong> ("we", "us", or "our") — an <strong>Advanced Learning Platform</strong> — collects, uses, and protects your personal information when you use the StudyMate AI mobile application.</p>
+  <p>This Privacy Policy explains how <strong>StudyMate AI</strong> ("we", "us", or "our") — a <strong>Tawjihi learning platform</strong> — collects, uses, and protects your personal information when you use the StudyMate AI mobile application.</p>
   <p>StudyMate AI serves:</p>
   <ul>
     <li><strong>Tawjihi students</strong> (Grade 11 and Grade 12) — structured curriculum: student books, activity books, workbooks, past exams, AI-generated digests, exams, flashcards, and key concepts.</li>
-    <li><strong>School students</strong> — general learning support and AI Q&A across subjects.</li>
-    <li><strong>University students</strong> — AI Q&A and knowledge assistance for their studies.</li>
-    <li><strong>Any learner</strong> — the AI assistant can answer questions and explain topics on demand.</li>
   </ul>
   <p><strong>Data Controller:</strong> alabaadnews (individual developer, Jordan)<br>
   <strong>Contact:</strong> <a href="mailto:alabaadnews@gmail.com">alabaadnews@gmail.com</a></p>
@@ -74,16 +71,10 @@
     <li>AI Q&A usage (count of questions asked — used for the free-use counter)</li>
   </ul>
 
-  <h3>2.3 Content You Save</h3>
-  <ul>
-    <li>Lessons you choose to save (optional, at your discretion)</li>
-    <li>Quiz results and progress (optional, stored for your reference)</li>
-  </ul>
+  <h3>2.3 AI Chat Queries</h3>
+  <p>When you use the "Ask AI" feature for Tawjihi content, your questions are sent to <strong>OpenAI</strong> (direct API) for processing. Your questions may be stored temporarily in your account history. You can delete this history from your profile.</p>
 
-  <h3>2.4 AI Chat Queries</h3>
-  <p>When you use the "Ask AI" feature — whether for Tawjihi content, school subjects, or university study — your questions are sent to <strong>Google Gemini</strong> (and, for certain features, <strong>OpenAI via Google Cloud</strong>) for processing. Your questions may be stored temporarily in your account history. You can delete this history from your profile.</p>
-
-  <h3>2.5 Information We Do NOT Collect</h3>
+  <h3>2.4 Information We Do NOT Collect</h3>
   <ul>
     <li>❌ Device model, OS version, or device ID (we do NOT collect these)</li>
     <li>❌ Location data</li>
@@ -97,7 +88,7 @@
     <tr><th>Purpose</th><th>Data Used</th></tr>
     <tr><td>Creating and managing your account</td><td>Email, phone, Google account info, Firebase UID</td></tr>
     <tr><td>Providing Tawjihi educational content</td><td>Auth status</td></tr>
-    <tr><td>Processing "Ask AI" questions (Tawjihi, school, university)</td><td>Your query text + your account</td></tr>
+    <tr><td>Processing "Ask AI" questions (Tawjihi)</td><td>Your query text + your account</td></tr>
     <tr><td>Enforcing the 15-free-uses limit</td><td>Usage counter</td></tr>
     <tr><td>Managing premium subscriptions (monthly/yearly via Google Play)</td><td>Firebase UID + Google Play subscription status</td></tr>
     <tr><td>Improving app stability</td><td>Crash reports (Firebase Crashlytics)</td></tr>
@@ -106,8 +97,7 @@
 
   <h2>4. AI Processing</h2>
   <ul>
-    <li><strong>Google Gemini AI:</strong> Used to process "Ask AI" queries (across all subjects and levels) and to generate educational content (digests, exams, flashcards, concepts) from Tawjihi curriculum PDFs.</li>
-    <li><strong>OpenAI:</strong> Used for certain AI features via Google Cloud. Queries sent to OpenAI are governed by OpenAI's API terms.</li>
+    <li><strong>OpenAI:</strong> Used to process "Ask AI" queries for Tawjihi content. Queries sent to OpenAI are governed by OpenAI's API terms.</li>
   </ul>
   <p>We do <strong>not</strong> use your data to train AI models. AI providers process your queries on our behalf, not for their own training.</p>
 
@@ -116,14 +106,13 @@
   <table>
     <tr><th>Provider</th><th>Purpose</th><th>Data Shared</th></tr>
     <tr><td>Firebase Authentication</td><td>Account login (Google, phone, email/password)</td><td>Email, phone, Google account info</td></tr>
-    <tr><td>Cloud Firestore</td><td>Storing user data (saved lessons, history, usage)</td><td>All user data stored in Firestore</td></tr>
+    <tr><td>Cloud Firestore</td><td>Storing user data (AI content history, usage)</td><td>All user data stored in Firestore</td></tr>
     <tr><td>Firebase Storage</td><td>Storing curriculum PDF files</td><td>No user data (read-only for users)</td></tr>
-    <tr><td>Firebase Cloud Functions</td><td>Secure PDF URL signing</td><td>Auth token</td></tr>
+    <tr><td>Firebase Cloud Functions</td><td>Secure PDF URL signing, usage tracking</td><td>Auth token</td></tr>
     <tr><td>Firebase Analytics</td><td>Aggregated app usage analytics</td><td>Anonymous events</td></tr>
     <tr><td>Firebase Crashlytics</td><td>Crash reporting</td><td>Crash logs (no personal data)</td></tr>
     <tr><td>Firebase App Check</td><td>Preventing abuse of the app</td><td>App integrity signals</td></tr>
-    <tr><td>Google Gemini AI</td><td>AI content generation and Ask AI</td><td>Your query text</td></tr>
-    <tr><td>OpenAI (via Google Cloud)</td><td>AI features</td><td>Your query text</td></tr>
+    <tr><td>OpenAI</td><td>AI features (Ask AI)</td><td>Your query text</td></tr>
     <tr><td>Google Play Billing</td><td>Processing premium subscriptions</td><td>Purchase receipt (no card details stored by us)</td></tr>
     <tr><td>Google Play Services</td><td>App distribution and updates</td><td>App installation data</td></tr>
   </table>
@@ -131,7 +120,7 @@
   <h2>6. Data Retention</h2>
   <p>Your data is retained until you delete your account. When you delete your account (Settings → Delete Account):</p>
   <ul>
-    <li>Your account, saved lessons, history, and usage data are permanently deleted from Firestore</li>
+    <li>Your account, AI content history, and usage data are permanently deleted from Firestore</li>
     <li>Deleted data is not recoverable</li>
     <li>Backups (if any) are purged on the next cleanup cycle</li>
   </ul>
@@ -149,7 +138,7 @@
   <p>For users in the EU (GDPR) or other jurisdictions, contact us for additional rights.</p>
 
   <h2>8. Children's Privacy</h2>
-  <p>StudyMate AI is intended for users aged <strong>16 and older</strong> (school students in higher grades, Tawjihi students, and university students). We do not knowingly collect data from children under 16. If you believe we have data from a child under 16, contact us at <a href="mailto:alabaadnews@gmail.com">alabaadnews@gmail.com</a> and we will delete it.</p>
+  <p>StudyMate AI is intended for users aged <strong>16 and older</strong> (Tawjihi students). We do not knowingly collect data from children under 16. If you believe we have data from a child under 16, contact us at <a href="mailto:alabaadnews@gmail.com">alabaadnews@gmail.com</a> and we will delete it.</p>
 
   <h2>9. International Data Transfers</h2>
   <p>Our data is stored on Firebase (Google Cloud) servers, which may be located outside Jordan (typically US or EU regions). By using the app, you consent to the transfer of your data to these servers. These transfers are protected by Google's security practices.</p>
